@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:9FEF00&height=180&text=KINNNG&fontSize=70&fontColor=FFFFFF&animation=fadeIn"/>
+<img src="./KINNNG%20(1).gif" width="100%" alt="KINNNG"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1500&color=9FEF00&center=true&vCenter=true&width=600&lines=root%40Kinnng%3A~%24+whoami;Penetration+Tester;Web+Security+Enthusiast;Hack+The+Box+Player;Always+Learning..."/>
 
